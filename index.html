@@ -1,0 +1,186 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Happy Birthday, Arun Kumar!</title>
+<meta name="claude:search" content="Playful pink birthday website for Arun Kumar with a 3D chocolate doughnut that gets hand-sprinkled and a 3D birthday cake. Scroll and the models travel between sections; pick sprinkle colours, read wishes, make a wish for confetti rain and play a birthday tune. Also called a birthday card or greeting page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#FFE6EE;--fg:#2B140E;--muted:#7A4D59;--line:rgba(43,20,14,.22);--card:#FFF4F8;--accent:#E0147A;--ink:#fff;--butter:#FFD23F;--fd:"Bagel Fat One","Arial Rounded MT Bold",system-ui,sans-serif;--fb:"DM Sans",system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1E100C;--fg:#FFE6EE;--muted:#CBA5B0;--line:rgba(255,230,238,.24);--card:#2B1913;--accent:#FF4FA3;--ink:#2B140E;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1E100C;--fg:#FFE6EE;--muted:#CBA5B0;--line:rgba(255,230,238,.24);--card:#2B1913;--accent:#FF4FA3;--ink:#2B140E;color-scheme:dark}
+body[data-mood=pink]{--bg:#FF5BA0;--fg:#2B140E;--muted:#5A2631;--line:rgba(43,20,14,.35);--card:#FF7DB3;--accent:#2B140E;--ink:#FFE6EE}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 var(--fb);transition:background-color .7s,color .7s;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg);transition:background-color .7s}
+h1,h2,h3,p{margin:0}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.page{position:relative;z-index:2}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(8px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+.logo{display:inline-flex;align-items:center;gap:10px;font:1.5rem/1 var(--fd);text-decoration:none;color:inherit}
+.logo i{display:inline-block;width:6px;height:16px;border-radius:3px}
+.logo i:nth-child(1){background:#FF2E93;transform:rotate(-24deg)}.logo i:nth-child(2){background:#FFD23F;transform:rotate(8deg) translateY(3px);margin-inline:-4px}.logo i:nth-child(3){background:#2F8CFF;transform:rotate(30deg)}
+.nl{display:flex;align-items:center;gap:18px;font-weight:500}.nl a{text-decoration:none;color:inherit}
+@media(max-width:640px){.hs{display:none}}
+.btn{font:inherit;font-weight:700;display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:99px;border:2px solid var(--fg);background:transparent;color:var(--fg);text-decoration:none;cursor:pointer;transition:transform .15s,background-color .25s}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}.btn:active{transform:scale(.97)}
+.btn.p{background:var(--accent);border-color:var(--accent);color:var(--ink)}.btn[disabled]{opacity:.45;cursor:wait}
+.nl .btn{padding:8px 16px}
+.stage{position:relative;touch-action:pan-y;cursor:grab;min-height:240px}
+#loading{position:absolute;inset:0;display:grid;place-items:center;font:1.4rem var(--fd);color:var(--muted);pointer-events:none}#loading.done{display:none}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:24px;min-height:min(80vh,720px);padding-block:40px 56px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.82rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.eyebrow:before{content:"";width:28px;height:3px;border-radius:2px;background:var(--accent)}
+h1{font:400 clamp(3.2rem,8.4vw,7rem)/.94 var(--fd);margin-block:18px 22px;text-wrap:balance}
+h1 span{display:block;animation:drop .9s cubic-bezier(.3,1.5,.5,1) backwards}h1 span:nth-child(2){animation-delay:.12s}h1 span:nth-child(3){animation-delay:.24s;color:var(--accent)}
+@keyframes drop{from{transform:translateY(-.9em) rotate(-5deg);opacity:0}}
+.lede{max-width:30rem;font-size:1.15rem;color:var(--muted)}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .stage{height:clamp(320px,52vw,640px)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;min-height:0;padding-top:16px;gap:0}.hero .stage{order:-1;height:84vw;max-height:440px;margin-bottom:24px}}
+section{padding-block:clamp(48px,8vw,110px)}
+h2{font:400 clamp(2.2rem,5vw,4rem)/1 var(--fd);margin-bottom:16px;text-wrap:balance}
+.two .wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}.two .stage{height:clamp(300px,44vw,560px)}
+.rev .stage{order:-1}
+@media(max-width:860px){.two .wrap{grid-template-columns:1fr}.two .stage{order:-1}}
+.sws{display:flex;flex-wrap:wrap;gap:10px;margin-block:22px}
+.sw{font:inherit;font-weight:500;display:inline-flex;align-items:center;gap:9px;padding:9px 16px 9px 10px;border-radius:99px;border:2px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer;transition:transform .15s,opacity .2s}
+.sw:hover:not([disabled]){transform:translateY(-2px)}
+.sw i{width:20px;height:20px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 2px rgba(0,0,0,.14);transition:transform .2s}
+.sw[aria-pressed=true]{border-color:var(--fg)}.sw[aria-pressed=false]{opacity:.55}.sw[aria-pressed=false] i{transform:scale(.5)}
+.count{font-weight:700;margin-bottom:18px}
+.marquee{overflow:hidden;border-block:2px solid var(--fg);background:var(--accent);color:var(--ink);transform:rotate(-1deg) scale(1.02)}
+.mq{display:flex;width:max-content;gap:28px;padding-block:12px;font:1.4rem var(--fd);white-space:nowrap;animation:mq 26s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+.cards{display:grid;gap:14px;margin-top:22px}
+.cards div{background:var(--card);border:2px solid var(--line);border-radius:24px;padding:18px 22px}
+.cards b{font:1.5rem var(--fd);color:var(--accent);font-weight:400}
+.cards p{color:var(--muted)}
+html.js .rv{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s cubic-bezier(.2,.8,.2,1)}html.js .rv.in{opacity:1;transform:none}
+.cta .wrap{display:flex;flex-direction:column;align-items:center;text-align:center}
+.cta .stage{width:min(100%,560px);height:clamp(280px,56vw,500px)}
+.cta h2{font-size:clamp(2.6rem,7vw,5.6rem)}
+.cta .lede{color:var(--fg)}
+footer{padding:24px 16px 40px;text-align:center;color:var(--fg);font-size:.95rem;line-height:1.7}footer small{font-size:.8rem;font-weight:500}
+@media(prefers-reduced-motion:reduce){h1 span,.mq{animation:none}html.js .rv{opacity:1;transform:none}}
+</style></head><body>
+<script>document.documentElement.classList.add("js")</script>
+<canvas id="gl"></canvas>
+<div class="page">
+<header class="nav"><div class="wrap"><a class="logo" href="#top"><span style="display:inline-flex"><i></i><i></i><i></i></span>Arun’s Day</a>
+<nav class="nl"><a class="hs" href="#build">Sprinkles</a><a class="hs" href="#wishes">Wishes</a><button class="btn" id="tune" type="button">♪ Tune</button><a class="btn p" href="#end">Cake</a></nav></div></header>
+<main id="top">
+<section class="hero" style="padding-block:0"><div class="wrap"><div>
+<span class="eyebrow">For Arun Kumar</span>
+<h1><span>Happy</span><span>Birthday,</span><span>Arun!</span></h1>
+<p class="lede">Happy birthday, Arun. Hope it’s a good one. There’s cake up here and a doughnut further down, so help yourself.</p>
+<div class="act"><button class="btn p" id="wish" type="button">Make a wish ✨</button><a class="btn" href="#build">See the doughnut</a></div></div>
+<div class="stage" data-stage="c" aria-label="3D birthday cake"><div id="loading" role="status">Baking…</div></div></div></section>
+<div class="marquee" aria-hidden="true"><div class="mq" id="mq"></div></div>
+<section class="two rev" id="wishes"><div class="wrap"><div class="rv"><span class="eyebrow">Wishes</span><h2>Cake first</h2>
+<p class="lede">A few things I hope this year brings you.</p>
+<div class="cards"><div><b>More laughs</b><p>Plenty of reasons to crack up with people you actually like.</p></div><div><b>Good news</b><p>The stuff you’ve been working on finally pays off.</p></div><div><b>Some rest</b><p>Enough sleep, a few lazy days, and no guilt about either.</p></div></div></div>
+<div class="stage" data-stage="c" aria-label="3D birthday cake"></div></div></section>
+<section class="two" id="build"><div class="wrap"><div class="rv"><span class="eyebrow">Doughnut</span><h2>Now the doughnut</h2>
+<p class="lede">Choose which sprinkles go on. Tap one on the doughnut to knock it off.</p>
+<div class="sws">
+<button class="sw" data-color="pink" style="--c:#FF5191" aria-pressed="true" disabled><i></i>Pink</button><button class="sw" data-color="red" style="--c:#E30D37" aria-pressed="true" disabled><i></i>Red</button><button class="sw" data-color="orange" style="--c:#FF3703" aria-pressed="true" disabled><i></i>Orange</button><button class="sw" data-color="yellow" style="--c:#FFB503" aria-pressed="true" disabled><i></i>Yellow</button><button class="sw" data-color="green" style="--c:#0D910F" aria-pressed="true" disabled><i></i>Green</button><button class="sw" data-color="blue" style="--c:#0837E3" aria-pressed="true" disabled><i></i>Blue</button><button class="sw" data-color="purple" style="--c:#5722B0" aria-pressed="true" disabled><i></i>Purple</button><button class="sw" data-color="white" style="--c:#EEEEEE" aria-pressed="true" disabled><i></i>White</button><button class="sw" data-color="hotpink" style="--c:#E0147A" aria-pressed="true" disabled><i></i>Hot pink</button></div>
+<p class="count" id="count">…</p><button class="btn" id="shake" type="button" disabled>Drop them again</button></div>
+<div class="stage" data-stage="d" data-tilt=".25" aria-label="Doughnut sprinkle station"></div></div></section>
+<section class="cta" id="end"><div class="wrap"><div class="stage" data-stage="c"></div>
+<h2>Happy birthday, Arun</h2><p class="lede">Enjoy your day.</p>
+<div class="act" style="justify-content:center"><button class="btn p" id="wish2" type="button">More confetti</button></div></div></section>
+</main><footer>Happy birthday, Arun. 🎂<br><small>Made by Sachin M</small></footer></div>
+
+<script src="assets/js/three.min.js"></script>
+<script src="assets/js/GLTFLoader.js"></script>
+<script src="assets/js/RoomEnvironment.js"></script>
+<script>
+const $=id=>document.getElementById(id),reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+$("mq").innerHTML=Array(8).fill("<span>Happy Birthday Arun</span><span>★</span><span>Cake</span><span>★</span><span>Doughnuts</span><span>★</span><span>Sprinkles</span><span>★</span>").join("");
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+function mood(){const on=$("end").getBoundingClientRect().top<innerHeight*.5;document.body.dataset.mood=on?"pink":"";window.inCta=on}
+addEventListener("scroll",mood,{passive:true});mood();
+// tune
+let ac,playing=false;
+function toggleTune(){if(playing){ac&&ac.close();ac=null;playing=false;$("tune").textContent="♪ Tune";return}
+ ac=new(window.AudioContext||window.webkitAudioContext)();playing=true;$("tune").textContent="♪ Stop";
+ const m=[67,67,69,67,72,71,67,67,69,67,74,72,67,67,79,76,72,71,69,77,77,76,72,74,72],d=[.75,.25,1,1,1,2,.75,.25,1,1,1,2,.75,.25,1,1,1,1,2,.75,.25,1,1,1,2];let t=ac.currentTime+.1;
+ m.forEach((n,i)=>{const o=ac.createOscillator(),g=ac.createGain(),L=d[i]*.42;o.type="triangle";o.frequency.value=440*Math.pow(2,(n-69)/12);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.18,t+.03);g.gain.exponentialRampToValueAtTime(.001,t+L);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+L+.05);t+=L});
+ const a=ac,iv=setInterval(()=>{if(a!==ac){clearInterval(iv);return}if(a.currentTime>t){clearInterval(iv);playing=false;ac=null;a.close();$("tune").textContent="♪ Tune"}},500)}
+$("tune").onclick=toggleTune;
+try{toggleTune();if(ac.state!=="running"){const evs=["click","touchend","pointerup","keydown"],go=()=>{if(!ac||ac.state==="running"){evs.forEach(v=>removeEventListener(v,go));return}ac.resume().then(()=>{if(ac&&ac.state==="running")evs.forEach(v=>removeEventListener(v,go))}).catch(()=>{})};evs.forEach(v=>addEventListener(v,go))}}catch(e){}
+// scene
+const loadEl=$("loading"),stages=[...document.querySelectorAll("[data-stage]")],dS=stages.filter(e=>e.dataset.stage=="d"),cS=stages.filter(e=>e.dataset.stage=="c");
+const R=new THREE.WebGLRenderer({canvas:$("gl"),antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio||1,2));R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;
+const S=new THREE.Scene(),FOV=30,DIST=9,C=new THREE.PerspectiveCamera(FOV,1,.1,60);C.position.set(0,0,DIST);
+try{S.environment=new THREE.PMREMGenerator(R).fromScene(new THREE.RoomEnvironment(),.04).texture}catch(e){S.add(new THREE.HemisphereLight(0xffffff,0x886677,1.4))}
+const key=new THREE.DirectionalLight(0xffffff,2.2);key.position.set(3,5,4);S.add(key);const rim=new THREE.DirectionalLight(0xffc2dc,1.4);rim.position.set(-4,2,-3);S.add(rim);
+function rig(){const r=new THREE.Group(),t=new THREE.Group(),s=new THREE.Group();r.add(t);t.add(s);r.visible=false;S.add(r);return{r,t,s}}
+const D=rig(),K=rig();let W=1,H=1,halfH=1;
+function size(){W=innerWidth;H=innerHeight;R.setSize(W,H,false);C.aspect=W/H;C.updateProjectionMatrix();halfH=Math.tan(THREE.MathUtils.degToRad(FOV/2))*DIST}
+addEventListener("resize",size);size();
+const buf=id=>{const b=atob($(id).textContent.trim()),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u.buffer};
+const clock=()=>performance.now()/1000,Q=THREE.Quaternion,tQ=new Q,tV=new THREE.Vector3,tE=new THREE.Euler,ID=new Q,invSpin=new Q;
+const spr=[],items=[];let ready=false,icing=null,popped=0;
+const spring=(s,dt)=>{s.v+=(s.t-s.s)*190*dt;s.v*=Math.exp(-9*dt);s.s+=s.v*dt};
+function replay(){const now=clock();let i=0;for(const s of spr){if(s.on.t<.5){s.state="rest";continue}s.H=2.6+Math.random()*2.2;s.df=Math.sqrt(2*s.H/9);s.jx=(Math.random()-.5)*1.1;s.jz=(Math.random()-.5)*1.1;s.q0.setFromEuler(tE.set(Math.random()*12-6,Math.random()*12-6,Math.random()*12-6));s.start=now+.15+Math.random()*1.5+i*.006;s.state="wait";s.mesh.visible=false;i++}}
+function upd(s,dt,now){spring(s.on,dt);const sc=Math.max(0,s.on.s),m=s.mesh;m.scale.setScalar(sc);
+ if(s.state=="wait"){if(now<s.start){m.visible=false;return}s.state="fall"}
+ m.visible=sc>.01;
+ if(s.state=="fall"){const el=now-s.start;if(el<s.df){const p=el/s.df;tV.set(s.jx*(1-p),s.H*(1-p*p),s.jz*(1-p));tV.applyQuaternion(invSpin).divideScalar(D.r.scale.x||1);m.position.copy(s.home).add(tV);m.quaternion.copy(s.q0).slerp(ID,1-Math.pow(1-Math.min(1,p*1.05),3));return}
+  const tb=el-s.df;if(tb<.42){const b=tb/.42;m.position.copy(s.home).add(tV.set(0,.07*Math.abs(Math.sin(b*Math.PI*1.5))*(1-b),0));m.quaternion.copy(ID);return}s.state="rest"}
+ m.position.copy(s.home);m.quaternion.copy(ID)}
+// confetti rain
+const RN=240,rain=new THREE.InstancedMesh(new THREE.CapsuleGeometry(.02,.1,2,6),new THREE.MeshStandardMaterial({roughness:.45}),RN),pal=["#FF5191","#E30D37","#FF3703","#FFB503","#0D910F","#0837E3","#5722B0","#EEEEEE","#E0147A"],cc=new THREE.Color,rp=[];
+for(let i=0;i<RN;i++){rain.setColorAt(i,cc.set(pal[i%9]));rp.push({x:0,y:-1e3,z:0,v:.9+Math.random()*1.3,rx:Math.random()*6,ry:Math.random()*6,wx:Math.random()*4-2,wy:Math.random()*4-2})}
+rain.frustumCulled=false;S.add(rain);const dm=new THREE.Object3D;let shower=0;
+function rainStep(dt,on){const top=halfH*1.15+.4,hw=halfH*C.aspect*1.1;for(let i=0;i<RN;i++){const p=rp[i];p.y-=p.v*dt;if(p.y<-top){if(on){p.y=top+Math.random()*top*1.6;p.x=(Math.random()*2-1)*hw;p.z=-1.5+Math.random()*3.5}else p.y=-1e3}p.rx+=p.wx*dt;p.ry+=p.wy*dt;dm.position.set(p.x,p.y,p.z);dm.rotation.set(p.rx,p.ry,0);dm.updateMatrix();rain.setMatrixAt(i,dm.matrix)}rain.instanceMatrix.needsUpdate=true}
+// models
+const L=new THREE.GLTFLoader();
+L.load("assets/models/doughnut.glb",g=>{const m=g.scene;m.traverse(o=>{if(!o.isMesh)return;if(o.name=="icing")icing=o;const k=/^sp_([a-z]+)_\d+$/.exec(o.name);if(!k)return;o.geometry.computeBoundingBox();const c=new THREE.Vector3;o.geometry.boundingBox.getCenter(c);o.geometry.translate(-c.x,-c.y,-c.z);o.position.copy(c);spr.push({mesh:o,color:k[1],home:c.clone(),on:{s:1,v:0,t:1},state:"rest",q0:new Q,start:0,df:1,H:3,jx:0,jz:0})});
+ D.s.add(m);D.r.visible=true;ready=true;loadEl.classList.add("done");document.querySelectorAll(".sw,#shake").forEach(b=>b.disabled=false);upCount();
+ if(!reduce){for(const s of spr){s.state="wait";s.start=Infinity;s.mesh.visible=false}}},undefined,()=>loadEl.textContent="The doughnut could not load.");
+L.load("assets/models/cake.glb",g=>{const m=g.scene,b=new THREE.Box3().setFromObject(m),z=b.getSize(new THREE.Vector3),c=b.getCenter(new THREE.Vector3);m.position.sub(c);const w=new THREE.Group;w.add(m);w.scale.setScalar(1.62/Math.max(z.x,z.z));K.s.add(w);K.r.visible=true;loadEl.classList.add("done");
+ m.traverse(o=>{const n=o.name;const t=/gold_bead|gold_sphere|big_gold/.test(n)?"g":/pearl/.test(n)?"p":/bear/.test(n)?"b":/pocky/.test(n)?"k":/rosette/.test(n)?"r":/choc/.test(n)?"c":"";if(t)items.push({o,t,i:items.length,s:o.scale.clone(),r:o.rotation.clone()})})},undefined,()=>{});
+// controls
+const sw=[...document.querySelectorAll(".sw")];
+function upCount(){$("count").textContent=spr.filter(s=>s.on.t>.5).length+" of "+spr.length+" sprinkles on"}
+sw.forEach(b=>b.onclick=()=>{const on=b.getAttribute("aria-pressed")!="true";b.setAttribute("aria-pressed",on);for(const s of spr)if(s.color==b.dataset.color){s.on.t=on?1:0;if(on){s.on.s=0;s.state="rest"}}upCount()});
+for(const id of["shake"])$(id).onclick=()=>ready&&replay();
+function celebrate(){if(ready)replay();shower=5}
+$("wish").onclick=celebrate;$("wish2").onclick=celebrate;
+let yaw=.5,yv=0,drag=false,lx=0,mx=0,my=0;
+dS.forEach(el=>{el.addEventListener("pointerdown",e=>{drag=true;lx=e.clientX;try{el.setPointerCapture(e.pointerId)}catch(_){}});el.addEventListener("pointermove",e=>{if(!drag)return;const dx=e.clientX-lx;lx=e.clientX;yaw+=dx*.012;yv=dx*.72});const up=()=>drag=false;el.addEventListener("pointerup",up);el.addEventListener("pointercancel",up)});
+addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+// pop sprinkles on tap
+const cur={s:1};const ray=new THREE.Raycaster,wp=new THREE.Vector3,ndc=new THREE.Vector2;let dn=null;
+dS.forEach(el=>{el.addEventListener("pointerdown",e=>dn={x:e.clientX,y:e.clientY});el.addEventListener("pointerup",e=>{if(!dn||!ready||Math.hypot(e.clientX-dn.x,e.clientY-dn.y)>6)return;ndc.set(e.clientX/W*2-1,-e.clientY/H*2+1);ray.setFromCamera(ndc,C);let best=null,bd=Math.pow(.1*cur.s,2);for(const s of spr){if(s.on.t<.5||s.state!="rest")continue;s.mesh.getWorldPosition(wp);const d=ray.distanceSqToPoint(wp);if(d<bd){bd=d;best=s}}if(best){best.on.t=0;upCount()}})});
+let cyaw=0,cv=0,cdrag=false,clx=0;
+cS.forEach(el=>{el.style.cursor="grab";el.addEventListener("pointerdown",e=>{cdrag=true;clx=e.clientX;try{el.setPointerCapture(e.pointerId)}catch(_){}});el.addEventListener("pointermove",e=>{if(!cdrag)return;const dx=e.clientX-clx;clx=e.clientX;cyaw+=dx*.012;cv=dx*.72});const up=()=>cdrag=false;el.addEventListener("pointerup",up);el.addEventListener("pointercancel",up)});
+// follow stages
+const cD={x:0,y:0,s:0,t:.3},cK={x:0,y:0,s:0,t:.45};let inited=false,wasCta=false,wasD=false;
+const lerp=(a,b,t)=>a+(b-a)*t,c01=v=>Math.max(0,Math.min(1,v)),sm=t=>t*t*(3-2*t),damp=(a,b,l,dt)=>lerp(a,b,1-Math.exp(-l*dt));
+function fol(list,f){let b=null;for(const el of list){const r=el.getBoundingClientRect(),cy=r.top+r.height/2,p=sm(c01(1.15-Math.abs(cy-H/2)/(H*.6)));if(!b||p>b.p)b={p,x:(r.left+r.width/2-W/2)*f,y:-(cy-H/2)*f,s:Math.min(r.width,r.height*1.25)*(el.dataset.stage=="c"?.82:1)*f/1.62,t:parseFloat(el.dataset.tilt||.3)}}return b}
+let last=clock();
+function frame(){const now=clock(),dt=Math.min(.05,now-last);last=now;const f=halfH*2/H,d=fol(dS,f),k=fol(cS,f);
+ if(!inited){Object.assign(cD,{x:d.x,y:d.y,s:d.s});Object.assign(cK,{x:k.x,y:k.y,s:k.s});inited=true}
+ for(const[c,g]of[[cD,d],[cK,k]]){c.x=damp(c.x,g.x,9,dt);c.y=damp(c.y,g.y,9,dt);c.s=damp(c.s,g.s,9,dt);c.t=damp(c.t,g.t,6,dt)}
+ if(!drag)yv=damp(yv,0,3,dt);if(!reduce&&!drag)yaw+=(.32+yv)*dt;
+ const dsc=cD.s*d.p;cur.s=cD.s;
+ D.r.position.set(cD.x,cD.y+(reduce?0:Math.sin(now*1.3)*.03*cD.s),0);D.r.scale.setScalar(Math.max(dsc,.0001));D.r.visible=ready&&dsc>.02;
+ D.t.rotation.set(cD.t+my*.12,mx*.25,0);D.s.rotation.y=yaw;D.r.updateMatrixWorld(true);D.s.getWorldQuaternion(invSpin).invert();
+ for(const s of spr)upd(s,dt,now);
+ if(d.p>.6&&!wasD&&ready&&!reduce)replay();wasD=d.p>.6;
+ const prox=k.p,cu2=cK;
+ // cake animation
+ const e=1+Math.max(0,shower)*.5;
+ K.r.position.set(cu2.x,cu2.y+(reduce?0:Math.sin(now*1.2)*.04*cu2.s),0);K.r.scale.setScalar(Math.max(cu2.s*prox,.0001));K.r.visible=prox>.02&&items.length>0;
+ K.t.rotation.set(.45+my*.12,mx*.2,0);if(!cdrag){cyaw+=cv*dt;cv=damp(cv,0,3,dt)}K.s.rotation.y=.12+cyaw+(reduce?0:Math.sin((now-(window.T0||(window.T0=now)))*.55)*.6);
+ if(!reduce)for(const a of items){const o=a.o,i=a.i;if(a.t=="g")o.scale.copy(a.s).multiplyScalar(1+.04*e*Math.sin(now*3+i));else if(a.t=="p")o.scale.copy(a.s).multiplyScalar(1+.025*Math.sin(now*2+i*.7));else if(a.t=="b")o.rotation.z=a.r.z+.05*e*Math.sin(now*2+i),o.scale.copy(a.s).multiplyScalar(1+.015*Math.sin(now*3+i));else if(a.t=="k")o.rotation.z=a.r.z+.025*e*Math.sin(now*1.5+i);else if(a.t=="r")o.scale.copy(a.s).multiplyScalar(1+.015*Math.sin(now*1.5+i));else o.rotation.y=a.r.y+.04*Math.sin(now+i)}
+ shower=Math.max(0,shower-dt);
+ wasCta=!!window.inCta;
+ if(!reduce)rainStep(dt,wasCta||shower>0);
+ R.render(S,C);requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+</script></body></html>
